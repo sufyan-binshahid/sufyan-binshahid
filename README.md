@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Email-sufyanbinshahid%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/sufyanbin-shahid-79a405280">
-    <img src="https://img.shields.io/badge/LinkedIn-Sufyan%20Bin%20Shahid-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Sufyan%20Bin%20Shahid-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 
 Embedded Systems Engineer based in Islamabad with a B.Sc. in Electrical Engineering from PIEAS. My day-to-day focus is embedded software and firmware: microcontroller code (ESP32, STM32, CubeCell), Embedded Linux systems on Jetson Orin NX (C/C++, Python, PySide6), low-power wireless links (LTE-M, NB-IoT, LoRa), and serial or network protocols (UART, SPI, CRC-16/XMODEM, NMEA-0183, MQTT, WebSockets).
 
-When a prototype needs custom boards or enclosures, I also handle hardware bring-up, Altium PCB layout, and SolidWorks CAD as supporting plus skills rather than my main focus.
+When a project needs custom hardware, I also handle board bring-up, Altium PCB layout, and SolidWorks enclosures alongside the firmware.
 
 ---
 
@@ -38,8 +38,8 @@ When a prototype needs custom boards or enclosures, I also handle hardware bring
       Kalman tracking filters, MATLAB FFT/IFFT spectral filtering, sensor fusion, and lightweight edge vision tests.
     </td>
     <td width="50%" valign="top">
-      <h4>Hardware Bring-Up (Plus Skill)</h4>
-      Board bring-up and sensor interfacing, plus supporting Altium PCB layout and SolidWorks enclosure design when a prototype needs custom hardware.
+      <h4>Hardware Bring-Up &amp; Prototyping</h4>
+      Board bring-up, sensor interfacing, and supporting Altium PCB layout or SolidWorks enclosures when a prototype needs custom hardware.
     </td>
   </tr>
 </table>
@@ -51,7 +51,7 @@ When a prototype needs custom boards or enclosures, I also handle hardware bring
 #### 1. Solar-Powered Cellular IoT Smart Trap Prototype
 `ESP32 Firmware` · `MQTT & Fallback Logic` · `SIM7000G (LTE-M / NB-IoT)` · `InfluxDB` · `Grafana` · `Flutter`
 
-Embedded firmware and telemetry pipeline built for my B.Sc. Electrical Engineering final-year project at PIEAS. The ESP32 firmware runs VL6180X optical counting, manages a 360-byte EEPROM config block, and steps through a multi-tier Wi-Fi, SIM7000G cellular, and captive AP fallback state machine before publishing MQTT payloads to Node-RED, InfluxDB, Grafana, and a Flutter client. Short-term outdoor tests were run at NARC Islamabad inside a custom solar-powered 3D-printed enclosure, alongside separate ESP32-CAM TFLite Micro frame tests.
+Embedded firmware and telemetry pipeline built for my B.Sc. Electrical Engineering final-year project at PIEAS. The ESP32 firmware reads VL6180X optical counts, stores network settings in a 360-byte EEPROM block, and falls back across Wi-Fi, SIM7000G cellular data, and a local captive AP before publishing MQTT payloads to Node-RED, InfluxDB, Grafana, and a Flutter app. Short-term outdoor tests were run at NARC Islamabad inside a custom solar-powered 3D-printed enclosure, alongside separate ESP32-CAM TFLite Micro frame tests.
 
 <table>
   <tr>
@@ -67,9 +67,9 @@ Embedded firmware and telemetry pipeline built for my B.Sc. Electrical Engineeri
 </table>
 
 #### 2. Two-Way LoRa AB02S &amp; GPS Telemetry Link
-`Embedded C/C++` · `SX1262 LoRa` · `ASR6502` · `NMEA / GNSS Parsing` · `MATLAB GUI`
+`Embedded C/C++` · `SX1262 LoRa` · `ASR6502` · `Onboard GNSS / NMEA` · `MATLAB GUI`
 
-Point-to-point bidirectional LoRa firmware and GPS telemetry protocol built during my Summer 2024 Embedded Systems internship. The MCU firmware handles packet framing, ACK verification, NMEA coordinate parsing, and 21 uA deep-sleep duty cycling across two CubeCell AB02S nodes, paired with a MATLAB serial GUI trigger for repeatable bench runs.
+Point-to-point bidirectional LoRa firmware and GPS telemetry protocol built during my Summer 2024 Embedded Systems internship. The MCU firmware handles packet framing, ACK verification, onboard GNSS NMEA coordinate parsing, and 21 uA deep-sleep duty cycling across two CubeCell AB02S nodes, paired with a MATLAB serial GUI trigger for repeatable bench runs.
 
 <table>
   <tr>
@@ -110,7 +110,7 @@ Communications and DSP software project combining asynchronous UART framing over
 ![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=38bdf8)
 ![C++](https://img.shields.io/badge/C%2B%2B-0f172a?style=flat-square&logo=cplusplus&logoColor=38bdf8)
 ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=38bdf8)
-![MATLAB](https://img.shields.io/badge/MATLAB-0f172a?style=flat-square&logo=mathworks&logoColor=f59e0b)
+![MATLAB](https://img.shields.io/badge/MATLAB-0f172a?style=flat-square)
 ![Dart](https://img.shields.io/badge/Dart%20%2F%20Flutter-0f172a?style=flat-square&logo=flutter&logoColor=38bdf8)
 ![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=e2e8f0)
 ![ESP32](https://img.shields.io/badge/ESP32-0f172a?style=flat-square&logo=espressif&logoColor=14b8a6)
@@ -121,16 +121,16 @@ Communications and DSP software project combining asynchronous UART framing over
 ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f59e0b)
 
 **Wireless &amp; Protocols**  
-![SIM7000G LTE-M](https://img.shields.io/badge/SIM7000G%20LTE--M%20%2F%20NB--IoT-111827?style=flat-square&logo=cellular&logoColor=14b8a6)
-![SX1262 LoRa](https://img.shields.io/badge/SX1262%20LoRa-111827?style=flat-square&logo=lorawan&logoColor=14b8a6)
+![SIM7000G LTE-M](https://img.shields.io/badge/SIM7000G%20LTE--M%20%2F%20NB--IoT-111827?style=flat-square)
+![SX1262 LoRa](https://img.shields.io/badge/SX1262%20LoRa-111827?style=flat-square&logo=rss&logoColor=14b8a6)
 ![MQTT](https://img.shields.io/badge/MQTT-111827?style=flat-square&logo=eclipsemosquitto&logoColor=38bdf8)
 ![WebSockets](https://img.shields.io/badge/WebSockets%20%2F%20TCP-111827?style=flat-square&logo=socketdotio&logoColor=38bdf8)
 ![UART SPI I2C](https://img.shields.io/badge/UART%20%7C%20SPI%20%7C%20I2C-111827?style=flat-square&logo=arduino&logoColor=14b8a6)
 ![Grafana](https://img.shields.io/badge/Grafana-111827?style=flat-square&logo=grafana&logoColor=f59e0b)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-111827?style=flat-square&logo=influxdb&logoColor=38bdf8)
 
-**Supporting Hardware &amp; CAD (Plus)**  
-![Altium Designer](https://img.shields.io/badge/Altium%20Designer-1e293b?style=flat-square&logo=altiumdesigner&logoColor=f59e0b)
+**Hardware &amp; CAD (Supporting)**  
+![Altium Designer](https://img.shields.io/badge/Altium%20Designer-1e293b?style=flat-square)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-1e293b?style=flat-square&logo=dassaultsystemes&logoColor=e2e8f0)
 
 ---
