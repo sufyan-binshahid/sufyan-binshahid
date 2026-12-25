@@ -14,11 +14,11 @@ Most of my day-to-day work involves microcontrollers and Linux boards (ESP32, ST
 
 | Project | Hardware & Stack | Summary |
 | :--- | :--- | :--- |
-| Cellular IoT Smart Trap | ESP32, SIM7000G (LTE-M/NB-IoT), VL6180X, MQTT, Node-RED, InfluxDB, Grafana, Flutter | Solar-powered insect monitoring node field-tested at NARC Islamabad with Wi-Fi/cellular fallback, cloud logging, mobile app, and ESP32-CAM vision tests. |
+| Cellular IoT Smart Trap Prototype | ESP32, SIM7000G (LTE-M/NB-IoT), VL6180X, MQTT, Node-RED, InfluxDB, Grafana, Flutter | Solar-powered insect monitoring prototype (bench and short-term outdoor tests at NARC Islamabad) with Wi-Fi/cellular fallback, MQTT logging, Flutter app, and ESP32-CAM tests. |
 | Two-Way LoRa & GPS Link | Heltec CubeCell AB02S (SX1262), Embedded C/C++, GPS, MATLAB | Point-to-point bidirectional LoRa packet link and low-power GPS coordinate telemetry with OLED verification and a serial GUI trigger. |
 | Coaxial Serial Link & Spectral Analysis | Arduino, ESP32, STM32 (UART/HC-05), MATLAB | Wired serial transfer over coaxial cable, MATLAB FFT/IFFT filtering and distortion tests on audio signals, and bare-metal STM32 Bluetooth telemetry. |
 
-Full firmware and design files are kept in private repositories. Feel free to email me if you'd like to discuss technical details.
+The firmware and hardware design files are kept in private repositories. If you need access to the code or want to discuss any technical details, please email me at [sufyanbinshahid@gmail.com](mailto:sufyanbinshahid@gmail.com).
 
 ### Experience & Education
 - Electrical Engineer (Jul 2025 - Present): Multi-layer PCB design in Altium, real-time sensor integration on Jetson Orin NX (PySide6, Ethernet MJPEG/WebSocket streams, CRC-16/XMODEM serial links, and Kalman tracking).
